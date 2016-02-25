@@ -11,7 +11,7 @@ This tutorial describes a procedure to publish a CPTL Data Model.
   * `schemas`: Contains schemas for each of the types of CPTL Data Models defined.  These schemas are specified using [jsonschema](http://json-schema.org). (Example:  [`cypsa-8sub/schemas`](https://github.com/cptlc/cptl-models/tree/master/cypsa-8sub/schemas))
 
 ## 2.  Validate the Model
-* Use the validation script (TBD!) to validate the CPTL Data Models relative to the defined schemas.
+* Use the validation script to validate the CPTL Data Models relative to the defined schemas. See the [`cptlc/model-validator/README](https://github.com/cptlc/model-validator).
 
 ## 3.  Document the Model
 * Create an HTML page to document the model.  (Example:  [`cypsa-8sub`](https://github.com/cptlc/cptlc.github.io/blob/master/models/cypsa-8sub.html) )
